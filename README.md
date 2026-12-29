@@ -37,7 +37,6 @@ https://github.com/user-attachments/assets/b1525a2d-97c4-428f-8bbe-2bdf129d7189
 
 - **One-Click Autofill**: Automatically checks all questionnaire radio buttons with your chosen grade (A, B, C, or D).
 - **Floating Web Widget**: Automatically detects survey pages and injects a sleek, dark glassmorphic control widget in the bottom-right corner of the portal page. No need to open the browser extension toolbar.
-- **Smart Variance Engine**: Randomly injects adjacent grades (e.g., 90% A, 10% B) to simulate realistic student responses and bypass uniform selection check filters.
 - **Auto-Submit Option**: Automatically submits the proforma 500ms after checking the radio buttons, allowing you to cycle through evaluations rapidly.
 - **Question-Aware Comments**: Reads each open-ended question (what worked best, key strengths, improvements, same teacher again) and writes a short answer that matches your grade and fits the portal's 100-character limit.
 - **Keeps Your Answers**: Ratings you click and comments you type yourself are not overwritten.
