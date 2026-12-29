@@ -39,12 +39,11 @@ https://github.com/user-attachments/assets/b1525a2d-97c4-428f-8bbe-2bdf129d7189
 - **Floating Web Widget**: Automatically detects survey pages and injects a sleek, dark glassmorphic control widget in the bottom-right corner of the portal page. No need to open the browser extension toolbar.
 - **Smart Variance Engine**: Randomly injects adjacent grades (e.g., 90% A, 10% B) to simulate realistic student responses and bypass uniform selection check filters.
 - **Auto-Submit Option**: Automatically submits the proforma 500ms after checking the radio buttons, allowing you to cycle through evaluations rapidly.
-- **Sentiment-Based Comment Generator**: Automatically drafts and writes distinct, randomized comments about the instructor and the course depending on the grade selected:
-  - **A (Strongly Agree)**: Positive, encouraging statements.
-  - **B (Agree)**: Generally supportive comments.
-  - **C (Disagree)**: Constructive, actionable feedback.
-  - **D (Strongly Disagree)**: Critical feedback highlighting improvement areas.
-  - *Note: If a form only has a single comment box, the extension automatically merges both instructor and course feedback into a single paragraph.*
+- **Question-Aware Comments**: Reads each open-ended question (what worked best, key strengths, improvements, same teacher again) and writes a short answer that matches your grade and fits the portal's 100-character limit.
+- **Keeps Your Answers**: Ratings you click and comments you type yourself are not overwritten.
+- **Safety Checks**: Asks you to choose the subject/teacher first, and never auto-submits while a question is unanswered.
+
+> Generated comments are generic. Please review them and edit anything that does not reflect your own opinion before submitting.
 
 ---
 
@@ -75,7 +74,7 @@ Since this extension is shared on GitHub and is not listed in the public Chrome 
 1. Navigate to the Air University QEC Survey System page:
    `https://portals.au.edu.pk/QEC/p1.aspx`
 2. You will see a dark floating control panel slide into view in the bottom-right corner.
-3. Select your desired grade, toggle **Smart Variance** or **Auto-Submit** if desired, and click **Fill Survey Questionnaire**.
+3. Choose the subject or teacher in the form first (this reloads the page), then select your desired grade, toggle **Smart Variance** or **Auto-Submit** if desired, and click **Fill Survey**.
 
 ---
 
